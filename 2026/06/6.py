@@ -54,10 +54,16 @@ print('Part 1:', center)
 # corner coordinates
 coordinates = {}
 if 'data' in input_file:
-    coordinates[1] = (47,30)
-    coordinates[2] = (29,59)
-    coordinates[3] = (56,35)
+    coordinates[1] = ('is',(47,30))
+    coordinates[2] = ('is',(29,59))
+    coordinates[3] = ('is',(56,35))
 else:
-    coordinates[1] = (11,20)
-    coordinates[2] = (10,22)
-    coordinates[3] = (12,20)
+    coordinates[1] = ('is',(11,20))
+    coordinates[2] = ('is',(10,22))
+    coordinates[3] = ('is',(12,20))
+
+if 'data' in input_file:
+    print('Part 2:', coordinates[2026])
+# else:
+    # print('Part 2:', coordinates[7])
+
